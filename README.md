@@ -4,7 +4,7 @@
 
 ![SQL Sage chat panel inside DBeaver — explaining a determinism bug and generating a corrected query](assets/screenshot.png)
 
-**Latest release: [1.0.0](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.0)** (15 December 2026): connection and Production badges in the chat header, start cards, Alt+Shift shortcuts, confirmation of every AI query on production databases that cannot enforce read-only, audit-log verification, Gemini (preview).
+**Latest release: [1.0.1](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.1)** (15 December 2026): the Codex provider works again (Codex works from the context SQL Sage sends, without SQL tools; use Claude or Gemini for schema lookups and queries). [1.0.0](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.0) (15 December 2026): connection and Production badges in the chat header, start cards, Alt+Shift shortcuts, confirmation of every AI query on production databases that cannot enforce read-only, audit-log verification, Gemini (preview).
 
 ## Why it's different
 
