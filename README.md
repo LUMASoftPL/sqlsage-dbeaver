@@ -4,7 +4,7 @@
 
 ![SQL Sage chat panel inside DBeaver — explaining a determinism bug and generating a corrected query](assets/screenshot.png)
 
-**Latest release: [1.0.3](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.3)** (15 December 2026): sign-in buttons name the CLI they open. [1.0.2](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.2): Codex uses the same database tools and safety gates as Claude and Gemini. [1.0.1](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.1): the Codex provider works again. [1.0.0](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.0): connection and Production badges in the chat header, start cards, Alt+Shift shortcuts, confirmation of every AI query on production databases that cannot enforce read-only, audit-log verification, Gemini (preview).
+**Latest release: [1.0.3](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.3)** (15 December 2026): sign-in buttons name the CLI they open ([announcement](https://github.com/LUMASoftPL/sqlsage-dbeaver/discussions/4)). [1.0.2](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.2): Codex uses the same database tools and safety gates as Claude and Gemini. [1.0.1](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.1): the Codex provider works again. [1.0.0](https://github.com/LUMASoftPL/sqlsage-dbeaver/releases/tag/v1.0.0): connection and Production badges in the chat header, start cards, Alt+Shift shortcuts, confirmation of every AI query on production databases that cannot enforce read-only, audit-log verification, Gemini (preview).
 
 ## Why it's different
 
