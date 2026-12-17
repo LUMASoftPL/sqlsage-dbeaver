@@ -1,6 +1,6 @@
 # SQL Sage for DBeaver
 
-**SQL Sage for DBeaver is an AI SQL assistant you install inside DBeaver 26.1.1 or newer** (a native OSGi plugin, via a p2 update site) — ask your database in plain English and get safe, schema-aware SQL on your live connection, signed in with your own **Claude** or **Codex (OpenAI / ChatGPT)** account (no API key), or **Gemini** as a preview. It runs as part of DBeaver on your machine; it is **not** a web app or an online SQL editor.
+**SQL Sage for DBeaver is an AI SQL assistant you install inside DBeaver 26.1.1 or newer** (a native OSGi plugin, via a p2 update site) — ask your database in plain English and get safe, schema-aware SQL on your live connection, working with the **Claude Code** or **Codex** CLI you already use (no API key), or **Gemini** through the Antigravity CLI as a preview. It runs as part of DBeaver on your machine; it is **not** a web app or an online SQL editor.
 
 ![SQL Sage chat panel inside DBeaver — explaining a determinism bug and generating a corrected query](assets/screenshot.png)
 
@@ -8,9 +8,9 @@
 
 ## Why it's different
 
-- **Keyless.** Runs on the Claude or Codex/ChatGPT account you already pay for (via the `claude` or `codex` CLI) — no separate API key, no metered second AI bill. Multi-provider: Anthropic **Claude** *and* OpenAI **Codex / ChatGPT**, switchable in the chat panel, plus Google **Gemini** as a preview (via the `agy` CLI).
+- **No API key.** Works with the Claude Code or Codex CLI you already use (Codex on your ChatGPT plan) — no API key, no extra AI bill. SQL Sage never sees, stores or transmits a provider key or token. Multi-provider: **Claude** and **Codex**, switchable in the chat panel, plus **Gemini** as a preview (via the `agy` CLI). All three use the same read-only database tools and safety gates.
 - **Safe by default — for production databases.** A parser chokepoint classifies every statement before it runs: read-only SELECT executes; INSERT / UPDATE / DELETE / DDL never run without an explicit confirmation dialog showing the exact SQL. A global **kill-switch** freezes all AI-initiated execution, and a **tamper-evident (hash-chained) local audit log** makes every action provable for your security team.
-- **Private.** Only your SQL and schema metadata (table/column names and types) are sent to the model — **never row values**, unless you opt in per session. Nothing leaves your machine except the model call itself.
+- **Private.** Only your SQL and schema metadata (table/column names and types) are sent to the model — **never row values**, unless you allow result sharing in Preferences and turn it on with `/share on` for that conversation (it resets on New Chat and on restart). Apart from the model call, the plugin only checks for updates and, with a paid licence, checks that licence; both can be switched off.
 - **Knows your connection.** Grounded in your live schema — tables, columns, keys, indexes — with the active connection, dialect and engine always shown. Multi-database via the DBeaver model + JDBC: PostgreSQL, MySQL/MariaDB, Oracle, SQL Server, SQLite and more; the dialect is detected from the connection.
 
 ## Install
@@ -43,4 +43,4 @@ The bundles are signed by **LUMA sp. z o.o.** (Certum). DBeaver only trust-signs
 
 Looking for SQL Server / SSMS? See the sibling product **[SQL Sage for SSMS](https://github.com/LUMASoftPL/sqlsage)** (https://sqlsage.lumasoft.org).
 
-SQL Sage for DBeaver is a commercial product by **Luma (LUMA sp. z o.o.)**. This repository hosts releases, docs and issue tracking; the product source is not open-source. Not affiliated with, or endorsed by, DBeaver, Anthropic, OpenAI or Google.
+SQL Sage for DBeaver is a commercial product by **Luma (LUMA sp. z o.o.)**. This repository hosts releases, docs and issue tracking; the product source is not open-source. Not affiliated with, endorsed or sponsored by Anthropic, OpenAI, Google or DBeaver Corp. Claude and Claude Code are trademarks of Anthropic, PBC; ChatGPT and Codex of OpenAI; Gemini and Antigravity of Google LLC; DBeaver of DBeaver Corp.
